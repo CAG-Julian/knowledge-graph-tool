@@ -1,0 +1,8 @@
+node_modules/
+dist/
+lint-out.txt
+lint_fixed_output.txt
+lint_output.txt
+lint_res*.json
+metadata.json
+ts-errors.txt
